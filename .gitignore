@@ -1,0 +1,9 @@
+profile.json
+.env
+resume.pdf
+*.pyc
+__pycache__/
+.venv/
+screenshots/
+*.db
+.venv/

@@ -1,0 +1,94 @@
+{
+  "personal": {
+    "full_name": "Arjun Mehta",
+    "first_name": "Arjun",
+    "last_name": "Mehta",
+    "email": "arjun.mehta@example.com",
+    "phone": "+91-9876543210",
+    "linkedin": "https://linkedin.com/in/arjunmehta",
+    "github": "",
+    "portfolio": "",
+    "location": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "zip": "400051"
+    }
+  },
+  "resume_path": "resume.pdf",
+  "experience": [
+    {
+      "title": "Engagement Manager",
+      "company": "McKinsey & Company",
+      "start_date": "2022-09",
+      "end_date": "present",
+      "description": "Led 6–8 week engagements for PE-backed portfolio companies and large-cap corporates across consumer, fintech, and industrial sectors. Built operating models, conducted commercial due diligence, and presented board-level strategy recommendations. Managed a team of 3 BAs and coordinated directly with C-suite clients."
+    },
+    {
+      "title": "Business Analyst",
+      "company": "McKinsey & Company",
+      "start_date": "2019-07",
+      "end_date": "2022-08",
+      "description": "Executed market-sizing, competitive benchmarking, and financial modelling across 12+ projects in financial services and consumer goods. Built three-statement models and scenario analyses used in M&A and market-entry decisions."
+    },
+    {
+      "title": "Summer Analyst",
+      "company": "Kotak Investment Banking",
+      "start_date": "2018-05",
+      "end_date": "2018-07",
+      "description": "Assisted in preparing CIMs and pitch books for mid-market M&A mandates in the consumer sector. Built comparable company and precedent transaction analyses."
+    }
+  ],
+  "education": [
+    {
+      "degree": "MBA (Finance & Strategy)",
+      "institution": "IIM Ahmedabad",
+      "graduation_year": "2019",
+      "gpa": "3.8 / 4.0"
+    },
+    {
+      "degree": "B.Tech Electrical Engineering",
+      "institution": "IIT Delhi",
+      "graduation_year": "2017",
+      "gpa": "9.1 / 10"
+    }
+  ],
+  "skills": [
+    "Financial Modelling (3-statement, DCF, LBO)",
+    "Commercial Due Diligence",
+    "Market Sizing & Competitive Analysis",
+    "M&A Advisory",
+    "Strategy Frameworks (Porter's 5 Forces, BCG Matrix, MECE)",
+    "Pitch Book & CIM Preparation",
+    "Excel & VBA",
+    "PowerPoint",
+    "Capital Allocation",
+    "Stakeholder Management",
+    "Python (data analysis)",
+    "SQL"
+  ],
+  "total_years_experience": 7,
+  "standard_answers": {
+    "why_this_role": "After seven years across strategy consulting and IB, I've consistently sat at the intersection of capital allocation, business model evaluation, and growth strategy. Moving into [VC / IB / Strategy] is the natural next step — I want to be on the principal side of investment decisions rather than the advisory side, and to build long-term conviction around sectors I've already spent years studying. My experience structuring commercial due diligence for PE deals and advising boards on market-entry gives me a differentiated lens on how businesses actually compound value.",
+    "notice_period_days": 60,
+    "current_ctc_inr_lpa": 52,
+    "expected_ctc_inr_lpa": 70,
+    "earliest_start_date": "2026-08-15",
+    "work_authorization": "Indian Citizen — no sponsorship required to work in India.",
+    "willing_to_relocate": true,
+    "preferred_work_mode": "In-office / Hybrid",
+    "cover_letter": "I am writing to express my strong interest in this role. Over the past seven years at McKinsey and in investment banking, I have developed deep expertise in financial modelling, commercial due diligence, and strategic advisory across financial services, consumer, and fintech sectors. I am now looking to bring that rigour to a principal investing or corporate strategy function where I can contribute to sourcing, evaluating, and executing high-conviction opportunities. I am confident that my analytical foundation, client-facing experience, and sector knowledge make me a strong fit for your team.",
+    "salary_expectations": "Open to discussion — currently at 52 LPA all-in; targeting 65–75 LPA depending on carry/bonus structure.",
+    "references_available": true,
+
+    "sector_focus": "Financial Services, Consumer & Retail, Fintech, Industrial / Manufacturing",
+    "deal_types_experience": "Commercial due diligence (buy-side), market-entry strategy, M&A pitch books, operating model redesign",
+    "investment_thesis_example": "I believe embedded finance will compress distribution costs for mid-market B2B lenders by 40–60 bps over the next five years, creating significant consolidation opportunity among regional NBFCs — a thesis I developed while advising a PE fund on a fintech platform acquisition.",
+    "why_switching_from_consulting": "Consulting gives you breadth — I've now worked across a dozen sectors and decision-types. What it doesn't give you is ownership of the outcome. I want to move to a role where I build conviction, commit capital or strategy, and live with the results over a 3–5 year horizon.",
+    "board_presentation_experience": "Yes — presented strategic roadmaps and M&A recommendations directly to Boards and Investment Committees on four engagements.",
+    "languages": "English (fluent), Hindi (native), Gujarati (conversational)",
+    "cfa_or_certifications": "CFA Level II cleared",
+    "gmat_score": "760",
+    "availability_for_case_interview": "Available with 48 hours notice"
+  }
+}

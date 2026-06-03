@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+profile.json
+resume.pdf
+resume.txt
+.env
+screenshots/
+checkpoints.db
+*.db
